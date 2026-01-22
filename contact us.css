@@ -1,0 +1,87 @@
+.on {
+    width: 50%;
+    height: 22px;
+    background-color: grey;
+    margin: auto;
+    margin-bottom: 30px;
+    padding-top: 20px;
+    padding-bottom: 0%;
+    padding-left: 20px;
+
+}
+
+.in {
+    width: 45%;
+    height: 40px;
+    background-color: violet;
+    margin: auto;
+    margin-bottom: 30px;
+    padding-top: 20px;
+    padding-bottom: 0%;
+    padding-left: 20px;
+}
+
+.at {
+    width: 45%;
+    height: 150px;
+    background-color: mediumturquoise;
+    margin: auto;
+    margin-bottom: 10px;
+    padding-top: 10px;
+    padding-bottom: 0%;
+    padding-left: 20px;
+
+}
+
+.under {
+    width: 45%;
+    height: 28px;
+    background-color: grey;
+    margin: auto;
+    margin-bottom: 30px;
+    padding-top: 20px;
+    padding-bottom: 0%;
+    padding-left: 20px;
+    text-align: center;
+
+}
+
+.lit {
+    background-color: darkgrey;
+}
+
+.button {
+    width: 55%;
+}
+.above{
+    text-align: center;
+    width: 50%;
+    height: 22px;
+    background-color: grey;
+    margin: auto;
+    margin-bottom: 30px;
+    padding-top: 20px;
+    padding-bottom: 0%;
+    padding-left: 20px;
+    
+
+}
+.over{
+     width: 50%;
+    height: 200px;
+    background-color: whitesmoke;
+    margin: auto;
+    margin-bottom: 20px;
+    margin-top: 10px;
+    
+    
+
+}
+.out{
+    width: 50%;
+    height: 200px;
+    padding-left: 200px;
+    margin: auto;
+    
+    
+}

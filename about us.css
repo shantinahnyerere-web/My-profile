@@ -1,0 +1,88 @@
+.king {
+    width: 50%;
+    height: 22px;
+    background-color: grey;
+    margin: auto;
+    margin-bottom: 30px;
+    padding-top: 20px;
+    padding-bottom: 0%;
+
+}
+
+.prince {
+    width: 50%;
+    height: 400px;
+    background-color: white;
+    margin: auto;
+    margin-bottom: 20px;
+
+
+
+}
+
+.queen {
+    width: 50%;
+    height: 150px;
+    background-color: burlywood;
+    margin: auto;
+    margin-bottom: 10px;
+    padding-top: 39px;
+
+
+}
+
+.pic {
+    width: 50%;
+    height: 35px;
+    background-color: yellowgreen;
+    margin: auto;
+    margin-bottom: 10px;
+}
+
+
+.lit {
+    margin-left: 100px;
+}
+
+.one {
+    width: 500px;
+    height: 400px;
+    background-color: aqua;
+    float: left;
+    padding-top: 10px;
+
+
+}
+
+.two {
+    width: 250px;
+    height: 400px;
+    background-color: white;
+    float: right;
+}
+
+.up {
+    width: 250px;
+    height: 200px;
+    background-color: chartreuse;
+    margin-bottom: 10px;
+
+}
+
+.down {
+    width: 250px;
+    height: 190px;
+    background-color: chocolate;
+
+}
+
+.photo {
+    width: 250px;
+    height: 200px;
+
+}
+
+.table {
+    padding-top: 30px;
+
+}
